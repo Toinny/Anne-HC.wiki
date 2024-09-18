@@ -1,14 +1,21 @@
 
 # Table of Contents
-1. [My Topic Title](#Heading-1)
+1. [My Topic Title](##Here-is-my-headline)
 2. [My topic subtitle](#these-are-vital-information)
-3. [My Introduction](an-ai-generated-futuristic-digital-mailbox)
+3. [Introduction](#introduction)
+4. [My Image](#an-ai-generated-futuristic-digital-mailbox)
+5. [Information Type](#information-type)
+6. [Contact](#contact)
 
-# Heading 1
-Here is my headline
 
-## These are vital information
 
+
+## Here is my headline
+
+
+
+
+### These are vital information
 
 | col1 | col2| col3 |
 --- | --- | ---
@@ -16,8 +23,26 @@ Here is my headline
 | First Name | Middle Name | Last Name |
 | Antoinette | Mawuli | Herrmann-Condobrey |
 
-### An AI generated futuristic digital mailbox
 
+
+
+### Introduction
+
+Welcome to Toinny's Wiki. This space is for software documentation. This Wiki belongs to Toinny - an Software Development student.
+
+
+
+
+
+#### An AI generated futuristic digital mailbox
+
+![Futuristic Mailbox. ](https://github.com/Toinny/Anne-HC/blob/main/Futuristic%20Mailbox%20Third.jpg)
+
+
+
+
+
+##### Information Type
 
 | **Information type** | **Description** |
  --- | ---
@@ -25,8 +50,11 @@ Here is my headline
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![Futuristic Mailbox. ](https://github.com/Toinny/Anne-HC/blob/main/Futuristic%20Mailbox%20Third.jpg)
+
+
+
+
+###### Contact
 
 [annobrey@gmail.com](mailto:annobrey@gmail.com) 
 
-Welcome to Toinny's Wiki. This space is for software documentation.
