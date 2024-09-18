@@ -1,13 +1,14 @@
 
 # Table of Contents
 1. [My Topic Title](#Heading-1)
-2. [My topic subtitle](#my-topic-subtitle)
+2. [My topic subtitle](#these-are-vital-information)
+3. [My Introduction](an-ai-generated-futuristic-digital-mailbox)
 
 # Heading 1
 Here is my headline
 
-## Heading 2
-Here is my table
+## These are vital information
+
 
 | col1 | col2| col3 |
 --- | --- | ---
@@ -15,7 +16,9 @@ Here is my table
 | First Name | Middle Name | Last Name |
 | Antoinette | Mawuli | Herrmann-Condobrey |
 
-### Heading 3
+### An AI generated futuristic digital mailbox
+
+
 | **Information type** | **Description** |
  --- | ---
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
