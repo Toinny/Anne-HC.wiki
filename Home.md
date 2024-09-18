@@ -17,7 +17,7 @@ Here is my table
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-https://github.com/Toinny/Anne-HC/blob/main/Futuristic%20Mailbox%20Third.jpg
+![Futuristic Mailbox. ](https://github.com/Toinny/Anne-HC/blob/main/Futuristic%20Mailbox%20Third.jpg)
 
 
 Welcome to Toinny's Wiki. This space is for software documentation.
