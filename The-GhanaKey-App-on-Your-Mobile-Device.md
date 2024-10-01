@@ -20,10 +20,10 @@ GhanaKey has 36 alphabets. Nine of these alphabets are special characters that y
 
 Examples of Ghanaian Phrases Written Correctly, Using GhanaKey, and improvised by a Regular Keyboard:
 
-| Col1 | Col2 |
---- | ---  
-| col1 text | col2 text |
+
 | Written in Local Ghanaian Lanaguage | Improvised by Universal / English alphabets |
+--- | ---  
+| Gbɔgbɔ Kɔkɔe | Gborgbor Korkoe
 
 
 Gbɔgbɔ Kɔkɔe   Gborgbor Korkoe
