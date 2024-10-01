@@ -8,6 +8,9 @@ GhanaKey has 36 alphabets - nine of which are special characters. Eight of the s
 
 PHOTO
 
+![IMG_4188](https://github.com/user-attachments/assets/e96179e0-a7ce-43d0-b3a5-d0506086a431)
+
+
 Examples of Ghanaian Phrases Written Correctly, Using GhanaKey, and improvised by a Regular Keyboard:
 
 Gbɔgbɔ Kɔkɔe   Gborgbor Korkoe
