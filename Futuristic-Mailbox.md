@@ -17,7 +17,7 @@
 
 ### These are vital information
 
-| col1 | col2| col3 |
+| col1 | col2 | col3 |
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 | First Name | Middle Name | Last Name |
