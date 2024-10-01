@@ -1,12 +1,19 @@
 # Summary
 
-GhanaKey for mobile devices is a keyboard app that lets you type in Ghanaian language. Including GhanaKey in your phone or tablet's keyboard list gives you access to local Ghanaian alphabets. You can switch between GhanaKey, your original keyboard and any other ones enabled on your phone. 
+GhanaKey is a keyboard app that lets you write in Ghanaian languages on your mobile device. GhanaKey gives you access to local Ghanaian language alphabets when you add it your mobile device's keyboard list. You can switch between GhanaKey, your original keyboard and any other keyboards you enable on your phone. 
+
+
+### The GhanaKey Mobile App
+
+![IMG_4189](https://github.com/user-attachments/assets/354716f4-6cdc-4cc9-85e1-fce94b2f272a)
+
 
 ## Detailed Overview
 
-GhanaKey has 36 alphabets - nine of which are special characters. Eight of the special characters represent local Ghanaian alphabets. The nineth character is the Cedi symbol - a symbol that represents the Ghanaian currency. The remaining 26 characters are the same as English alphabets. Writing in a Ghanaian language typically requires some blending of the regular and special characters. Some expressions may require special characters only and others may require regular characters only. Words in the Ghanaian language are often written with English alphabets substituting Ghanaian alphabets. This is true, especially on mobile devices, in chats and other digital communications that are mostly informal. Using the right Ghanaian alphabets makes your writing stand out, more comprehensible and appreciated. GhanaKey helps you accomplish that. 
+GhanaKey has 36 alphabets. Nine of these alphabets are special characters that your device's original keyboard does not have. Eight of the special characters are local Ghanaian letters. The nineth character is the cedi symbol. The cedi symbol represents Ghana's currency. The remaining 26 characters are universal letters used in English language. Most local Ghanaian words contain both Ghanaian and universal alphabets. This means you can use GhanaKey exclusively to write in local Ghanaian and English languages. Using the right Ghanaian alphabets in writing from your mobile device comes with unique advantages that is much more difficult to get from a computer's keyboard. 
 
-### Photo of GhanaKey Keyboard
+
+## Photo of GhanaKey Keyboard
 
 ![IMG_4188](https://github.com/user-attachments/assets/e96179e0-a7ce-43d0-b3a5-d0506086a431)
 
