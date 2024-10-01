@@ -6,6 +6,8 @@ GhanaKey for mobile devices is a keyboard app that lets you type in Ghanaian lan
 
 GhanaKey has 36 alphabets - nine of which are special characters. Eight of the special characters represent local Ghanaian alphabets. The nineth character is the Cedi symbol - a symbol that represents the Ghanaian currency. The remaining 26 characters are the same as English alphabets. Writing in a Ghanaian language typically requires some blending of the regular and special characters. Some expressions may require special characters only and others may require regular characters only. Words in the Ghanaian language are often written with English alphabets substituting Ghanaian alphabets. This is true, especially on mobile devices, in chats and other digital communications that are mostly informal. Using the right Ghanaian alphabets makes your writing stand out, more comprehensible and appreciated. GhanaKey helps you accomplish that. 
 
+PHOTO
+
 Examples of Ghanaian Phrases Written Correctly, Using GhanaKey, and improvised by a Regular Keyboard:
 
 Gbɔgbɔ Kɔkɔe   Gborgbor Korkoe
