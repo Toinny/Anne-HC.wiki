@@ -44,8 +44,14 @@ To add the GhanaKey to your device after downloading the app, go to:
 4. **Locate "keyboards"**
 5. **Add NewKeyboard**
 
-In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
-ing-Started-as-User-Assistance-Developer/wiki/www.jpdocu.com) By Jordan Stanchev
+Video on how to use GhanaKey
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=ohaK-DVGRqk">
+         <img src="https://img.youtube.com/vi/ohaK-DVGRqk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
 
 #### Contact
 
