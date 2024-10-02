@@ -39,8 +39,8 @@ To add the GhanaKey to your device after downloading the app, go to:
 1. **Settings**
 2. **General**
 3. **Keyboard**
-4. **Locate "keyboards"**
-5. **Add NewKeyboard**
+4. Locate **"keyboards"**
+5. **Add New Keyboard**
 
 #### Video on how to use GhanaKey
 
