@@ -40,3 +40,6 @@ Words in the Ghanaian language are often written with English words substituting
 In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
 ing-Started-as-User-Assistance-Developer/wiki/www.jpdocu.com) By Jordan Stanchev
 
+#### Contact
+
+[Email](annobrey@gmail.com)
