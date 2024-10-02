@@ -40,42 +40,50 @@ GhanaKey has 36 alphabets. Nine of these alphabets are special characters that y
 ### To add the GhanaKey to your device after downloading the app, use the steps below:
 
 
-### Step 1: Go to ****Settings****
+### Step 1: 
+Go to ****Settings****
 
 ![IMG_4191](https://github.com/user-attachments/assets/d5d94fd5-93f3-4775-a071-6fb84f921dc1)
 
 
-### Step 2: Go to ****General****
+### Step 2: 
+Go to ****General****
 
 ![IMG_4192](https://github.com/user-attachments/assets/3a0fc4b6-5352-4c3d-898b-a73bc1c5648c)
 
 
-### Step 3: Go to ****Keyboard****
+### Step 3: 
+Go to ****Keyboard****
 
 ![IMG_4193](https://github.com/user-attachments/assets/1e5325ff-9abc-4974-826e-5aaf1fc80195)
 
 
-### Step 4: Find ****Keyboards**** under ****Keyboard****
+### Step 4: 
+Find ****Keyboards**** under the ****Keyboard**** tab
 
 ![IMG_4194](https://github.com/user-attachments/assets/82d43d46-2ec8-45d4-b81c-aea9bef690b9)
 
 
-### Step 5: Click on ****Add New Keyboard****
+### Step 5: 
+Click on ****Add New Keyboard****
 
 ![IMG_4195](https://github.com/user-attachments/assets/41923b04-6cf6-41e0-b8c9-cd15c396d20a)
 
 
-### Step 6: Look for ****GhanaKey**** under **THIRD-PARTY KEYBOARDS** and select it
+### Step 6: 
+Look for ****GhanaKey**** under **THIRD-PARTY KEYBOARDS** and select it
 
 ![IMG_4196](https://github.com/user-attachments/assets/ac1040e1-4d1c-40a3-bed6-54ce98564f82)
 
 
-### Step 7: Crosscheck to be sure ****GhanaKey**** now appears under active keyboards
+### Step 7: 
+Crosscheck to be sure ****GhanaKey**** now appears under active keyboards
 
-![IMG_4196](https://github.com/user-attachments/assets/505a8a9b-8045-4855-8ae8-2732930f477a)
+![IMG_4197](https://github.com/user-attachments/assets/4ec4924d-dcb8-47d1-a606-3fdb449bad68)
 
 
-### Step 8: Choose whether to allow full access to the **GhanaKey** app or not. Do so by toggling the green knob on or off as shown in the photo.
+### Step 8: 
+Choose whether to allow full access to the **GhanaKey** app or not. Do so by toggling the green knob on or off as shown in the photo.
 
 ![IMG_4200](https://github.com/user-attachments/assets/1f5dd632-ce37-4159-a35f-8b18db0a88d8)
 
