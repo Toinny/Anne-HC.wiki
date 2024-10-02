@@ -1,11 +1,17 @@
+
+### The GhanaKey Mobile App
+
+![IMG_4189](https://github.com/user-attachments/assets/354716f4-6cdc-4cc9-85e1-fce94b2f272a)
+
+
 # Summary
 
 GhanaKey is a keyboard app that lets you write in Ghanaian languages on your mobile device. GhanaKey gives you access to local Ghanaian language alphabets when you add it your mobile device's keyboard list. You can switch between GhanaKey, your original keyboard and any other keyboards you enable on your phone. 
 
 
-### The GhanaKey Mobile App
+### Photo of GhanaKey Keyboard
 
-![IMG_4189](https://github.com/user-attachments/assets/354716f4-6cdc-4cc9-85e1-fce94b2f272a)
+![IMG_4188](https://github.com/user-attachments/assets/e96179e0-a7ce-43d0-b3a5-d0506086a431)
 
 
 ## Detailed Overview
@@ -20,11 +26,6 @@ GhanaKey has 36 alphabets. Nine of these alphabets are special characters that y
 | Lower Cases: | ₵    ƶ    ʒ    ɖ    ƒ    ɔ    ɛ    ʋ    ŋ    ɣ | 
 
 
-### Photo of GhanaKey Keyboard
-
-![IMG_4188](https://github.com/user-attachments/assets/e96179e0-a7ce-43d0-b3a5-d0506086a431)
-
-
 ### Examples of Ghanaian Phrases Written Correctly, Using GhanaKey, and improvised by a Regular Keyboard:
 
 
@@ -35,7 +36,13 @@ GhanaKey has 36 alphabets. Nine of these alphabets are special characters that y
 | Ɛkɔm | Ekom | Hunger |
 | Aƒenɔ | Afenor | Madam |
 
-Words in the Ghanaian language are often written with English words substituting Ghanaian alphabets. This is true, especially on mobile devices, in chats and other digital communications. However, if you have to write a formal communication that includes Ghanaian expressions,  
+To add the GhanaKey to your device after downloading the app, go to:
+
+1. **Settings**
+2. **General**
+3. **Keyboard**
+4. **Locate "keyboards"**
+5. **Add NewKeyboard**
 
 In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
 ing-Started-as-User-Assistance-Developer/wiki/www.jpdocu.com) By Jordan Stanchev
