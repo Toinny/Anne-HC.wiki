@@ -51,6 +51,6 @@ To add the GhanaKey to your device after downloading the app, go to:
 </div>
 
 
-#### Contact
+#### **Contact**
 
 [annobrey@gmail.com](mailto:annobrey@gmail.com)
