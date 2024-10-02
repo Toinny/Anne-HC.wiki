@@ -42,4 +42,4 @@ ing-Started-as-User-Assistance-Developer/wiki/www.jpdocu.com) By Jordan Stanchev
 
 #### Contact
 
-[annobrey@gmail.com](mail to:annobrey@gmail.com)
+[annobrey@gmail.com](mailto:annobrey@gmail.com)
