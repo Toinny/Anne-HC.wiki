@@ -34,15 +34,10 @@ GhanaKey has 36 alphabets. Nine of these alphabets are special characters that y
 | Ɛkɔm | Ekom | Hunger |
 | Aƒenɔ | Afenor | Madam |
 
-### To add the GhanaKey to your device after downloading the app, go to:
-
-1. **Settings**
-2. **General**
-3. **Keyboard**
-4. Locate **"keyboards"**
-5. **Add New Keyboard**
 
 ## Iphone 
+
+### To add the GhanaKey to your device after downloading the app, use the steps below:
 
 
 ### Step 1: Go to ****Settings****
@@ -57,12 +52,12 @@ GhanaKey has 36 alphabets. Nine of these alphabets are special characters that y
 
 ### Step 3: Go to ****Keyboard****
 
-![IMG_4194](https://github.com/user-attachments/assets/54f6c62c-0c0a-492c-b4d5-9cdf3047bb64)
+![IMG_4193](https://github.com/user-attachments/assets/1e5325ff-9abc-4974-826e-5aaf1fc80195)
 
 
 ### Step 4: Find ****Keyboards**** under ****Keyboard****
 
-![IMG_4195](https://github.com/user-attachments/assets/baf132dc-a118-463e-a1d3-b7a1e8a62171)
+![IMG_4194](https://github.com/user-attachments/assets/82d43d46-2ec8-45d4-b81c-aea9bef690b9)
 
 
 ### Step 5: Click on ****Add New Keyboard****
