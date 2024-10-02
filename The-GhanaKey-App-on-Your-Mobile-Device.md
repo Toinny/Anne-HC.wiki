@@ -42,7 +42,7 @@ To add the GhanaKey to your device after downloading the app, go to:
 4. **Locate "keyboards"**
 5. **Add NewKeyboard**
 
-Video on how to use GhanaKey
+#### Video on how to use GhanaKey
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=ohaK-DVGRqk">
