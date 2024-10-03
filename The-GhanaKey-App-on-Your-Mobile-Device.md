@@ -113,8 +113,7 @@ Choose whether to allow full access to the **GhanaKey** app or not. Do so by tog
 
 ## Summary
 
-Using the right Ghanaian alphabets in writing from your mobile device comes with unique advantages. One smart way GhanaKey can benefit you is typing local Ghanaian phrases on your mobile device and transferring them to documents on your computer, using text apps such as Google Doc and Microsoft Word. 
-
+Using the right Ghanaian alphabets comes with unique advantages. GhanaKey makes it easier to achieve these. One smart way the app can benefit you is transferring text from your mobile device to documents on your computer. You can do so through text apps such as Google Doc and Microsoft Word. 
 
 
 #### ****Contact****
