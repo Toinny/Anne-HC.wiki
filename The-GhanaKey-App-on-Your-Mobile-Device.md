@@ -22,7 +22,7 @@
 
 ## What is GhanaKey?
 
-GhanaKey is a keyboard app that lets you write in Ghanaian languages on your mobile device. GhanaKey gives you access to local Ghanaian alphabets when you add it your mobile device's keyboard list. You can switch between GhanaKey, your original keyboard and any other keyboards you enable on your device. 
+GhanaKey is a keyboard app that lets you write in Ghanaian languages on your mobile device. GhanaKey gives you access to local Ghanaian alphabets when you add the app to your keyboard list. You can switch between GhanaKey, your original keyboard and any other keyboards you enable on your device. 
 
 
 ### Photo of GhanaKey keyboard as it appears on your device
