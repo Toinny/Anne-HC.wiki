@@ -25,9 +25,9 @@
 GhanaKey is a keyboard app that lets you write in Ghanaian languages on your mobile device. GhanaKey gives you access to local Ghanaian alphabets when you add the app to your keyboard list. You can switch between GhanaKey, your original keyboard and any other keyboards you enable on your device. 
 
 
-### Photo of GhanaKey keyboard as it appears on your device
+## Photo of GhanaKey keyboard as it appears on your device
 
-![IMG_4188](https://github.com/user-attachments/assets/e96179e0-a7ce-43d0-b3a5-d0506086a431)
+<img src="https://github.com/user-attachments/assets/e96179e0-a7ce-43d0-b3a5-d0506086a431" width="400" />
 
 
 ## Detailed Overview
@@ -35,7 +35,7 @@ GhanaKey is a keyboard app that lets you write in Ghanaian languages on your mob
 GhanaKey has 36 alphabets. Nine of these alphabets are special characters that your device's original keyboard does not have. Eight of the special characters are local Ghanaian letters. The nineth character is the cedi symbol. The cedi symbol represents Ghana's currency. The remaining 26 characters are universal letters used in English language. Most local Ghanaian words contain both Ghanaian and universal alphabets. This means you can use GhanaKey exclusively to write in local Ghanaian and English languages. 
 
 
-### Local Ghanaian Alphabets found on GhanaKey, presented in upper and lower cases
+## Local Ghanaian Alphabets found on GhanaKey, presented in upper and lower cases
 
 | Upper Cases: | ₵    Ƶ    Ʒ    Ɖ    Ƒ    Ɔ    Ɛ    Ʋ    Ŋ    Ɣ |
 --- | ---
@@ -43,7 +43,7 @@ GhanaKey has 36 alphabets. Nine of these alphabets are special characters that y
 
 
 
-### Below are examples of Ghanaian Phrases written correctly - using GhanaKey, and improvised versions by universal alphabets:
+## Below are examples of Ghanaian Phrases written correctly - using GhanaKey, and improvised versions by universal alphabets:
 
 
 | Local Ghanaian Lanaguage | Universal / English alphabets | Meaning |
@@ -108,7 +108,7 @@ Crosscheck to be sure ****GhanaKey**** now appears under active keyboards
 <img src="https://github.com/user-attachments/assets/4ec4924d-dcb8-47d1-a606-3fdb449bad68" width="300" />
 
 
-### Step 8: 
+## Step 8: 
 Choose whether to allow full access to the **GhanaKey** app or not. Do so by toggling the green knob on or off as shown in the photo.
 
 
@@ -120,7 +120,7 @@ Choose whether to allow full access to the **GhanaKey** app or not. Do so by tog
 Using the right Ghanaian alphabets comes with unique advantages. GhanaKey makes it easier to achieve these. One smart way the app can benefit you is transferring text from your mobile device to documents on your computer. You can do so through text apps such as Google Doc and Microsoft Word. 
 
 
-#### ****Contact****
+## ****Contact****
 
 [annobrey@gmail.com](mailto:annobrey@gmail.com)
 
