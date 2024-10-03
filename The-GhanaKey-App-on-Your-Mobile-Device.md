@@ -7,7 +7,7 @@
 5. [Examples](#below-are-examples-of-ghanaian-phrases-written-correctly---using-ghanakey-and-improvised-versions-by-universal-alphabets)
 6. [Video on how to use GhanaKey](#video-instruction-on-how-to-use-ghanakey)
 7. [Text instructions on how to use GhanaKey](#text-instructions-on-how-to-use-ghanakey)
-   * [Iphone and iOS Users](#iphone-and-ios-users)
+8. [Iphone and iOS Users](#iphone-and-ios-users)
    * [Step 1, 2 and 3](#step-1-2-and-3)
    * [Step 4 and 5](#step-4-and-5)
    * [Step 6](#step-6)
