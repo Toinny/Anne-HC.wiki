@@ -7,7 +7,7 @@
 5. [Examples](#below-are-examples-of-ghanaian-phrases-written-correctly---using-ghanakey-and-improvised-versions-by-universal-alphabets)
 6. [Video on how to use GhanaKey](#video-instruction-on-how-to-use-ghanakey)
 7. [Text instructions on how to use GhanaKey](#text-instructions-on-how-to-use-ghanakey)
-8. [Iphone Users](#iphone-users)
+8. [Iphone and iOS Users](#iphone-and-ios-users)
 9. [Step 1, 2 and 3](#step-1-2-and-3)
 10. [Step 4 and 5](#step-4-and-5)
 11. [Step 6](#step-6)
@@ -68,7 +68,7 @@ GhanaKey has 36 alphabets. Nine of these alphabets are special characters that y
 
 ## Text instructions on how to use **GhanaKey** 
 
-## Iphone and IOS Users: 
+## Iphone and iOS Users: 
 ### How to add the GhanaKey to your device after downloading the app:
 
 
