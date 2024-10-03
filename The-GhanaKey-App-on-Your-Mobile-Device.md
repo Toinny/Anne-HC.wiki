@@ -77,11 +77,11 @@ GhanaKey has 36 alphabets. Nine of these alphabets are special characters that y
 
 Go to ****Settings**** on your phone's home screen, click on ****General**** and ****Keyboard****
 
-<img src="https://github.com/user-attachments/assets/d5d94fd5-93f3-4775-a071-6fb84f921dc1" width="400" />
+<img src="https://github.com/user-attachments/assets/d5d94fd5-93f3-4775-a071-6fb84f921dc1" width="300" />
 
-<img src="https://github.com/user-attachments/assets/3a0fc4b6-5352-4c3d-898b-a73bc1c5648c" width="400" />
+<img src="https://github.com/user-attachments/assets/3a0fc4b6-5352-4c3d-898b-a73bc1c5648c" width="300" />
 
-<img src="https://github.com/user-attachments/assets/c897495a-1bd2-4074-b49c-0f5968a4ca2c" width="400" />
+<img src="https://github.com/user-attachments/assets/c897495a-1bd2-4074-b49c-0f5968a4ca2c" width="300" />
 
 
 ## Step 4 and 5: 
@@ -90,29 +90,29 @@ Find ****Keyboards**** under the ****Keyboard**** tab and click on ****Add New K
 
 
 
-<img src="https://github.com/user-attachments/assets/82d43d46-2ec8-45d4-b81c-aea9bef690b9" width="400" />
+<img src="https://github.com/user-attachments/assets/82d43d46-2ec8-45d4-b81c-aea9bef690b9" width="300" />
 
-<img src="https://github.com/user-attachments/assets/41923b04-6cf6-41e0-b8c9-cd15c396d20a" width="400" />
+<img src="https://github.com/user-attachments/assets/41923b04-6cf6-41e0-b8c9-cd15c396d20a" width="300" />
 
 
 ## Step 6: 
 Look for ****GhanaKey**** under **THIRD-PARTY KEYBOARDS** and select it
 
 
-<img src="https://github.com/user-attachments/assets/ac1040e1-4d1c-40a3-bed6-54ce98564f82" width="400" />
+<img src="https://github.com/user-attachments/assets/ac1040e1-4d1c-40a3-bed6-54ce98564f82" width="300" />
 
 
 ## Step 7: 
 Crosscheck to be sure ****GhanaKey**** now appears under active keyboards
 
-<img src="https://github.com/user-attachments/assets/4ec4924d-dcb8-47d1-a606-3fdb449bad68" width="400" />
+<img src="https://github.com/user-attachments/assets/4ec4924d-dcb8-47d1-a606-3fdb449bad68" width="300" />
 
 
 ### Step 8: 
 Choose whether to allow full access to the **GhanaKey** app or not. Do so by toggling the green knob on or off as shown in the photo.
 
 
-<img src="https://github.com/user-attachments/assets/1f5dd632-ce37-4159-a35f-8b18db0a88d8" width="400" />
+<img src="https://github.com/user-attachments/assets/1f5dd632-ce37-4159-a35f-8b18db0a88d8" width="300" />
 
 
 ## Summary
