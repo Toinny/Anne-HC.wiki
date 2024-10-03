@@ -14,7 +14,7 @@
 13. [Step 7](#step-7)
 14. [Step 8](#step-8)
 16. [Contact](#contact)
-17. [Summary]
+17. [Summary](#summary)
 
 
 ![IMG_4189](https://github.com/user-attachments/assets/354716f4-6cdc-4cc9-85e1-fce94b2f272a)
