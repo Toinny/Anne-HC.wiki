@@ -13,8 +13,8 @@
    * [Step 6](#step-6)
    * [Step 7](#step-7)
    * [Step 8](#step-8)
-   * [Contact](#contact)
-   * [Summary](#summary)
+9. [Contact](#contact)
+10. [Summary](#summary)
 
 
 ![IMG_4189](https://github.com/user-attachments/assets/354716f4-6cdc-4cc9-85e1-fce94b2f272a)
