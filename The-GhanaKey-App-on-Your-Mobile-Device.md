@@ -1,8 +1,27 @@
+# Table of Contents
+
+1. [What is GhanaKey?](#what-is-ghanakey)
+2. [Photo of GhanaKey](#photo-of-ghanakey-keyboard-as-it-appears-on-your-device)
+3. [Detail Overview](#detailed-overview)
+4. [Local alphabets](#local-ghanaian-alphabets-found-on-ghanakey-presented-in-upper-and-lower-cases)
+5. [Examples](#below-are-examples-of-ghanaian-phrases-written-correctly---using-ghanakey-and-improvised-versions-by-universal-alphabets)
+6. [Iphone](#iphone)
+7. [Step 1](#step-1)
+8. [Step 2](#step-2)
+9. [Step 3](#step-3)
+10. [Step 4](#step-4)
+11. [Step 5](#step-5)
+12. [Step 6](#step-6)
+13. [Step 7](#step-7)
+14. [Step 8](#step-8)
+15. [Video on how to use GhanaKey]( #video-on-how-to-use-ghanakey)
+16. [Contact](#contact)
+
 
 ![IMG_4189](https://github.com/user-attachments/assets/354716f4-6cdc-4cc9-85e1-fce94b2f272a)
 
 
-# What is GhanaKey?
+## What is GhanaKey?
 
 GhanaKey is a keyboard app that lets you write in Ghanaian languages on your mobile device. GhanaKey gives you access to local Ghanaian language alphabets when you add it your mobile device's keyboard list. You can switch between GhanaKey, your original keyboard and any other keyboards you enable on your device. 
 
