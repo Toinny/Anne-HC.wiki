@@ -69,7 +69,7 @@ GhanaKey has 36 alphabets. Nine of these alphabets are special characters that y
 ## Text instructions on how to use **GhanaKey** 
 
 ## Iphone and iOS Users: 
-### How to add the GhanaKey to your device after downloading the app:
+### Adding GhanaKey to your device after downloading the app:
 
 
 ### Step 1, 2 and 3: 
