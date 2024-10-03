@@ -8,6 +8,7 @@
 6. [Video on how to use GhanaKey](#video-instruction-on-how-to-use-ghanakey)
 7. [Text instructions on how to use GhanaKey](#text-instructions-on-how-to-use-ghanakey)
 8. [Iphone and iOS Users](#iphone-and-ios-users)
+   Adding the GhanaKey to your keyboard list
    * [Step 1, 2 and 3](#step-1-2-and-3)
    * [Step 4 and 5](#step-4-and-5)
    * [Step 6](#step-6)
