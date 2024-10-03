@@ -5,17 +5,16 @@
 3. [Detail Overview](#detailed-overview)
 4. [Local alphabets](#local-ghanaian-alphabets-found-on-ghanakey-presented-in-upper-and-lower-cases)
 5. [Examples](#below-are-examples-of-ghanaian-phrases-written-correctly---using-ghanakey-and-improvised-versions-by-universal-alphabets)
-6. [Iphone](#iphone)
-7. [Step 1](#step-1)
-8. [Step 2](#step-2)
-9. [Step 3](#step-3)
-10. [Step 4](#step-4)
-11. [Step 5](#step-5)
-12. [Step 6](#step-6)
+6. [Video on how to use GhanaKey](#video-instruction-on-how-to-use-ghanakey)
+7. [Text instructions on how to use GhanaKey](#text-instructions-on-how-to-use-ghanakey)
+8. [Iphone Users](#iphone-users)
+9. [Step 1, 2 and 3](#step-1-2-and-3)
+10. [Step 4 and 5](#step-4-and-5)
+11. [Step 6](#step-6)
 13. [Step 7](#step-7)
 14. [Step 8](#step-8)
-15. [Video on how to use GhanaKey]( #video-on-how-to-use-ghanakey)
 16. [Contact](#contact)
+17. [Summary]
 
 
 ![IMG_4189](https://github.com/user-attachments/assets/354716f4-6cdc-4cc9-85e1-fce94b2f272a)
@@ -43,6 +42,7 @@ GhanaKey has 36 alphabets. Nine of these alphabets are special characters that y
 | Lower Cases: | ₵    ƶ    ʒ    ɖ    ƒ    ɔ    ɛ    ʋ    ŋ    ɣ | 
 
 
+
 ### Below are examples of Ghanaian Phrases written correctly - using GhanaKey, and improvised versions by universal alphabets:
 
 
@@ -54,37 +54,41 @@ GhanaKey has 36 alphabets. Nine of these alphabets are special characters that y
 | Aƒenɔ | Afenor | Madam |
 
 
-## Iphone 
 
-### To add the GhanaKey to your device after downloading the app, use the steps below:
+### Video instruction on how to use **GhanaKey**
 
 
-### Step 1: 
-Go to ****Settings****
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=ohaK-DVGRqk">
+         <img src="https://img.youtube.com/vi/ohaK-DVGRqk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+
+
+## Text instructions on how to use **GhanaKey** 
+
+## Iphone and IOS Users: 
+### How to add the GhanaKey to your device after downloading the app:
+
+
+### Step 1, 2 and 3: 
+Go to ****Settings**** on your phone's home screen, click on ****General**** and ****Keyboard****
 
 ![IMG_4191](https://github.com/user-attachments/assets/d5d94fd5-93f3-4775-a071-6fb84f921dc1)
 
 
-### Step 2: 
-Go to ****General****
-
 ![IMG_4192](https://github.com/user-attachments/assets/3a0fc4b6-5352-4c3d-898b-a73bc1c5648c)
 
-
-### Step 3: 
-Go to ****Keyboard****
 
 ![IMG_4193](https://github.com/user-attachments/assets/1e5325ff-9abc-4974-826e-5aaf1fc80195)
 
 
-### Step 4: 
-Find ****Keyboards**** under the ****Keyboard**** tab
+### Step 4 and 5: 
+Find ****Keyboards**** under the ****Keyboard**** tab and click on ****Add New Keyboard****
 
 ![IMG_4194](https://github.com/user-attachments/assets/82d43d46-2ec8-45d4-b81c-aea9bef690b9)
 
-
-### Step 5: 
-Click on ****Add New Keyboard****
 
 ![IMG_4195](https://github.com/user-attachments/assets/41923b04-6cf6-41e0-b8c9-cd15c396d20a)
 
@@ -107,14 +111,8 @@ Choose whether to allow full access to the **GhanaKey** app or not. Do so by tog
 ![IMG_4200](https://github.com/user-attachments/assets/1f5dd632-ce37-4159-a35f-8b18db0a88d8)
 
 
-### Video on how to use **GhanaKey**
+## Summary
 
-
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=ohaK-DVGRqk">
-         <img src="https://img.youtube.com/vi/ohaK-DVGRqk/0.jpg" style="width:100%;">
-      </a>
-</div>
 
 
 #### ****Contact****
