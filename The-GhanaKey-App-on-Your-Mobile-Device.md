@@ -17,7 +17,7 @@
 10. [Contact](#contact)
 
 
-![IMG_4189](https://github.com/user-attachments/assets/354716f4-6cdc-4cc9-85e1-fce94b2f272a)
+<p align="center"> <img src="https://github.com/user-attachments/assets/354716f4-6cdc-4cc9-85e1-fce94b2f272a" /> </p>
 
 
 ## What is GhanaKey?
@@ -75,13 +75,14 @@ GhanaKey has 36 alphabets. Nine of these alphabets are special characters that y
 
 ## Step 1, 2 and 3: 
 
-Go to ****Settings**** on your phone's home screen, click on ****General**** and ****Keyboard****
+Go to ****Settings**** on your phone's home screen, click on ****General**** and then, ****Keyboard****
 
 <img src="https://github.com/user-attachments/assets/d5d94fd5-93f3-4775-a071-6fb84f921dc1" width="300" />
 
 <img src="https://github.com/user-attachments/assets/3a0fc4b6-5352-4c3d-898b-a73bc1c5648c" width="300" />
 
 <img src="https://github.com/user-attachments/assets/c897495a-1bd2-4074-b49c-0f5968a4ca2c" width="300" />
+
 
 
 ## Step 4 and 5: 
@@ -95,11 +96,13 @@ Find ****Keyboards**** under the ****Keyboard**** tab and click on ****Add New K
 <img src="https://github.com/user-attachments/assets/41923b04-6cf6-41e0-b8c9-cd15c396d20a" width="300" />
 
 
+
 ## Step 6: 
 Look for ****GhanaKey**** under **THIRD-PARTY KEYBOARDS** and select it
 
 
 <img src="https://github.com/user-attachments/assets/ac1040e1-4d1c-40a3-bed6-54ce98564f82" width="300" />
+
 
 
 ## Step 7: 
