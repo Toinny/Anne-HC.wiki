@@ -79,11 +79,9 @@ Go to ****Settings**** on your phone's home screen, click on ****General**** and
 
 <img src="https://github.com/user-attachments/assets/d5d94fd5-93f3-4775-a071-6fb84f921dc1" width="400" />
 
+<img src="https://github.com/user-attachments/assets/3a0fc4b6-5352-4c3d-898b-a73bc1c5648c" width="400" />
 
-<img src="https://github.com/user-attachments/assets/3a0fc4b6-5352-4c3d-898b-a73bc1c5648c width="400" /)
-
-
-<img src="https://github.com/user-attachments/assets/1e5325ff-9abc-4974-826e-5aaf1fc80195 width="400" /)
+<img src="https://github.com/user-attachments/assets/c897495a-1bd2-4074-b49c-0f5968a4ca2c" width="400" />
 
 
 ## Step 4 and 5: 
@@ -125,3 +123,7 @@ Using the right Ghanaian alphabets comes with unique advantages. GhanaKey makes 
 #### ****Contact****
 
 [annobrey@gmail.com](mailto:annobrey@gmail.com)
+
+
+
+
